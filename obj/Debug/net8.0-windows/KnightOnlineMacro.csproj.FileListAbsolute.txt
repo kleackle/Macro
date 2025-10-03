@@ -1,0 +1,14 @@
+C:\Users\Kleackle\Desktop\Macro\bin\Debug\net8.0-windows\KnightOnlineMacro.exe
+C:\Users\Kleackle\Desktop\Macro\bin\Debug\net8.0-windows\KnightOnlineMacro.deps.json
+C:\Users\Kleackle\Desktop\Macro\bin\Debug\net8.0-windows\KnightOnlineMacro.runtimeconfig.json
+C:\Users\Kleackle\Desktop\Macro\bin\Debug\net8.0-windows\KnightOnlineMacro.dll
+C:\Users\Kleackle\Desktop\Macro\bin\Debug\net8.0-windows\KnightOnlineMacro.pdb
+C:\Users\Kleackle\Desktop\Macro\obj\Debug\net8.0-windows\KnightOnlineMacro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kleackle\Desktop\Macro\obj\Debug\net8.0-windows\KnightOnlineMacro.AssemblyInfoInputs.cache
+C:\Users\Kleackle\Desktop\Macro\obj\Debug\net8.0-windows\KnightOnlineMacro.AssemblyInfo.cs
+C:\Users\Kleackle\Desktop\Macro\obj\Debug\net8.0-windows\KnightOnlineMacro.csproj.CoreCompileInputs.cache
+C:\Users\Kleackle\Desktop\Macro\obj\Debug\net8.0-windows\KnightOnlineMacro.dll
+C:\Users\Kleackle\Desktop\Macro\obj\Debug\net8.0-windows\refint\KnightOnlineMacro.dll
+C:\Users\Kleackle\Desktop\Macro\obj\Debug\net8.0-windows\KnightOnlineMacro.pdb
+C:\Users\Kleackle\Desktop\Macro\obj\Debug\net8.0-windows\KnightOnlineMacro.genruntimeconfig.cache
+C:\Users\Kleackle\Desktop\Macro\obj\Debug\net8.0-windows\ref\KnightOnlineMacro.dll
